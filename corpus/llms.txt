@@ -2,7 +2,7 @@
 
 # Jed Anderson
 
-> Jed Anderson writes on environmental superintelligence: the thesis that continuous, physics-grounded information infrastructure can protect the living world at a scale and speed no policy regime reaches. This index lists only the canonical pieces; every page also has a markdown version at its URL plus `.md`.
+> Jed Anderson writes on environmental superintelligence: the thesis that continuous, physics-grounded information infrastructure can protect the living world at a scale and speed no policy regime reaches. Canonical essays are the curated core; Recent lists the newest work and Optional lists every other published essay, so nothing published is missing from this index. Every page also has a markdown version at its URL plus `.md`.
 
 ## Key Named Concepts
 > Recurring concepts coined or developed across the corpus. Each names the canonical essay where the concept is derived.
@@ -34,6 +34,18 @@
 - [Small and Everywhere](https://jedanderson.org/essays/small-and-everywhere.md): Compression and redundancy look like opposite instructions—shrink the message, or copy it—but they act on different things: compression finds the smallest true description, redundancy writes that description in many independent places. Nature uses both to make a fact knowable and incorruptible at once, which gives a concrete rule for protecting the living world: know it small, keep it everywhere—the first makes truth cheap, the second makes lying expensive.
 - [The Bond-Bit Ratio](https://jedanderson.org/essays/bond-bit-ratio.md): Information is at least 240 times cheaper than force, as a matter of physical law. This page derives the floor ratio between Landauer's bound at 300 K and the C–H bond enthalpy, fixes the constants, and exists to be cited. (DOI: https://doi.org/10.5281/zenodo.20723029) (SSRN: https://ssrn.com/abstract=6958708)
 
+## Recent
+- [The Living Laws](https://jedanderson.org/essays/living-laws.md): A public discussion draft of thirteen laws that stand in front of eleven major U.S. environmental statutes. A shared Living Earth Act keeps every existing goal but writes the law about the living place itself: one public Living Record of each place across air, water, and land; a measurable Share for each source; Signals when a place nears a stress level people set in advance; and an aim that places gain, not only hold. A Living Machines Act makes a named person answer for every machine that runs or directs what these laws limit. Current law stays in force, duty by duty, until a public finding shows measurement protects at least as well.
+- [Living NEPA](https://jedanderson.org/essays/living-nepa.md): A 14-slide deck proposing a first-principles rewrite of the National Environmental Policy Act. NEPA's features—one study, once, on paper—are workarounds for a 1969 inability to see the Earth; the law signed December 3, 2026 makes each workaround faster and removes none. Living NEPA unbundles knowing from choosing in five verbs (know, foresee, choose, correct, learn), writes only the slow human ring of values, limits and consent into law, and stakes a public bet: a full NEPA review in 30 minutes by January 20, 2029.
+- [The Frontline Defenders](https://jedanderson.org/essays/frontline-defenders.md): Written for environmental managers: humans are the first thing the universe has made that can see harm coming to other kinds of life and choose to stop it, and the trained few posted at the fence line are that capacity's special forces. Because the second law makes spilling easy and un-spilling hard, the person upstream matters most; as machines take the copying, those managers become the architects of the reflex and the people who teach environmental AI what harm means.
+- [The EnviroAI Checker](https://jedanderson.org/essays/enviroai-checker.md): A 14-slide deck on how to trust AI work that no person can read. The Riemann proof ran 17 million lines and was still verified, because people wrote the claim beforehand and a small, readable program checked every step. The EnviroAI Checker is designed to carry that method into environmental work: people keep the aim, the test, and the measurements, and every number arrives with a receipt reading pass, fail, or not checked.
+- [The First Reflex](https://jedanderson.org/essays/first-reflex.md): A plain-language blueprint for our place in nature: life has always grown larger by wiring faster loops, and environmental law that answers in years cannot stop harms that spread in hours. With cheap sensors, instant networks, and Earth-system AI arriving together, humanity can give the planet its first reflex—starting at factory fence lines, rivers, forests, and oceans—with a fast machine reflex below and human judgment above.
+- [The Planetary Self](https://jedanderson.org/essays/planetary-self.md): Argues that humanity is the channel through which the biosphere is wiring itself into a larger self. A self can span at most signal speed times its own tempo, and in optical fiber Earth is one reflex wide; control theory shows why environmental law that closes in years cannot damp harms that unfold in hours, and why the answer is a three-tier cascade—a fast machine reflex below, slow human intention above, cosmic stewardship beyond—together with four hard constraints that could break the blueprint.
+- [Seeing the It-Bit](https://jedanderson.org/essays/seeing-the-it-bit.md): Twenty-three 60-second daily practices that train the reader to see every object as an it-bit: physical stuff and its exact arrangement at the same time. Each exercise pairs one concrete action with the physics underneath—Shannon's bit, Boltzmann's entropy, the 10-bit-per-second straw of conscious thought, the one-reflex-wide Earth, the heat cost of forgetting, extinction as lost pattern—labels every claim as measured, established, calculated, or synthesis, and ends on the closed sense-decide-act loop that can now be built for the living world.
+- [Stop Serving as the Wiring Between Machines](https://jedanderson.org/essays/stop-serving-as-the-wiring-between-machines.md): Environmental compliance still routes machine-generated numbers through human brains that consciously process 10 to 50 bits per second, because permits were written in English that software could not read. Drawing on Zheng & Meister's bandwidth measurements and TCEQ's FY 2025 enforcement record, the essay argues that this human-wire architecture consumes roughly 80% of compliance labor and drives about a quarter of formal Texas citations, and that AI reading of permits, continuous telemetry, and real-time payback now let people be unwired and returned to judgment.
+- [Texas: One Percent for the Living World](https://jedanderson.org/essays/texas-one-percent.md): An 11-slide proposal answering the Governor's question of what data centers owe Texas: not money but computing. Every data center in the state pledges one percent of its capacity to a public trust that verifies what the industry reports, protects Texas water, air, coast, and land, and trains the first Large Environmental Model.
+- [The Large Environmental Model](https://jedanderson.org/essays/large-environmental-model.md): A 15-slide deck arguing that AI has learned from the wrong half of the world—what humans wrote—and that a large environmental model, trained on the Earth's living systems and the law that protects them, should be judged by one test: whether living systems do better. It lays out the model's architecture, the open Nature Benchmark, a three-generation build, and the case for starting in Texas.
+
 ## Books
 - [Bits Protect Its: A Children's Book](https://jedanderson.org/books/bits-protect-its-childrens-book.md): A picture book carrying the corpus's central thesis—Bits Protect Its—down to first principles a child can follow. It traces the hundred-year chain of discovery from Maxwell's demon through Shannon, Landauer, Bennett, and Wheeler to a single claim: knowing is cheaper than forcing, by law. And it introduces Jed's Angel, the planetary-scale defender that watches, thinks, and gently nudges the living world toward life.
 - [Listening](https://jedanderson.org/books/listening.md): A children's picture book adapting 'Bits Protect Its.' Book Two in the series that began with 'We Are Why It Might.' Walks young readers through the gap between how fast nature speaks and how slowly human law and attention have answered—then through the satellites, sensors, and learning machines that are finally closing it in their lifetime. The wager: this generation will be the first in four billion years to hear the planet almost as fast as it speaks.
@@ -52,5 +64,97 @@
 ## Data
 - [Canonical Claims Dataset (JSON)](https://jedanderson.org/data/canonical-claims.json): Build-time deterministic extraction of every numerical claim in the published essay corpus — scientific values, ratios, percentages, durations, counts — each with stable identifier, source-essay slug, sentence-level context, and (where curated) epistemic status, uncertainty, and citation. Browseable at [https://jedanderson.org/data](https://jedanderson.org/data). Schema and pipeline notes at [https://github.com/jedanderson432/jedanderson-site/blob/main/docs/CLAIMS_EXTRACTION.md](https://github.com/jedanderson432/jedanderson-site/blob/main/docs/CLAIMS_EXTRACTION.md). CC-BY-4.0.
 - [Lines](https://jedanderson.org/lines): Compressed thesis lines from the corpus, each linked to the essay it distills.
+
+## Optional
+- [The Record Becomes the Thing](https://jedanderson.org/essays/record-becomes-the-thing.md)
+- [A Paradigm Shift in AI Safety](https://jedanderson.org/essays/paradigm-shift-in-ai-safety.md)
+- [Superintelligence, Grounded in Life](https://jedanderson.org/essays/superintelligence-grounded-in-life.md)
+- [The Planet Is the Benchmark](https://jedanderson.org/essays/planet-is-the-benchmark.md)
+- [Recursive Environmental Self-Improvement](https://jedanderson.org/essays/recursive-environmental-self-improvement.md)
+- [Two Pictures of the Universe](https://jedanderson.org/essays/two-pictures-of-the-universe.md)
+- [Gravity Is a Receipt](https://jedanderson.org/essays/gravity-is-a-receipt.md)
+- [A Physical Theory of Information](https://jedanderson.org/essays/physical-theory-of-information.md)
+- [Physics, Bit First](https://jedanderson.org/essays/physics-bit-first.md)
+- [The End of the Snapshot](https://jedanderson.org/essays/end-of-the-snapshot.md)
+- [The Frozen Instrument](https://jedanderson.org/essays/frozen-instrument.md)
+- [The Law of Larger Selves](https://jedanderson.org/essays/law-of-larger-selves.md)
+- [The Invention of Elsewhere](https://jedanderson.org/essays/invention-of-elsewhere.md)
+- [The Environmental Loop Through Time](https://jedanderson.org/essays/environmental-loop-through-time.md)
+- [Nature-Aligned AI](https://jedanderson.org/essays/nature-aligned-ai.md)
+- [The Automation of Why](https://jedanderson.org/essays/automation-of-why.md)
+- [Environmental Latency: Closing the Hundred-Billion-Fold Control Gap Between Ecological Disturbance and Human Response](https://jedanderson.org/essays/environmental-latency.md)
+- [Planetary Dead Time: Overcoming the Hundred-Billion-Fold Control Gap in Environmental Stewardship](https://jedanderson.org/essays/planetary-dead-time.md)
+- [Nature Computes](https://jedanderson.org/essays/nature-computes.md)
+- [The Latency of Care](https://jedanderson.org/essays/latency-of-care.md)
+- [The Compute We Owe the Earth](https://jedanderson.org/essays/compute-we-owe-the-earth.md)
+- [The Energy That Doesn't Burn](https://jedanderson.org/essays/energy-that-doesnt-burn.md)
+- [Vita Omnia: A Children's Book](https://jedanderson.org/essays/vita-omnia-childrens-book.md)
+- [Why von Neumann Was Right](https://jedanderson.org/essays/why-von-neumann-was-right.md)
+- [Are We Primarily Spiritual Beings?](https://jedanderson.org/essays/are-we-primarily-spiritual-beings.md)
+- [Homo Spiritus — Human 3.0](https://jedanderson.org/essays/homo-spiritus-human-3-0.md)
+- [Vita Omnia](https://jedanderson.org/essays/vita-omnia.md)
+- [Magnifica Vita: Humanitas & Natura](https://jedanderson.org/essays/magnifica-vita.md)
+- [Artificial Energy](https://jedanderson.org/essays/artificial-energy.md)
+- [The Arc](https://jedanderson.org/essays/the-arc.md)
+- [Bits Protect Its](https://jedanderson.org/essays/bits-protect-its.md)
+- [AI Is Now Writing More of Reality Than We Are](https://jedanderson.org/essays/ai-is-now-writing-more-of-reality.md)
+- [The Wrong Question](https://jedanderson.org/essays/wrong-question.md)
+- [The One White Hole](https://jedanderson.org/essays/one-white-hole.md)
+- [The Convergence](https://jedanderson.org/essays/convergence.md)
+- [Possibility / Exponentiality Training](https://jedanderson.org/essays/possibility-exponentiality-training.md)
+- [A Walk You've Never Taken](https://jedanderson.org/essays/walk-youve-never-taken.md)
+- [AI & Quantum: Information Technologies and the Future of Environmental Protection](https://jedanderson.org/essays/underpinnings-of-ai-quantum-physics.md)
+- [The First Defender](https://jedanderson.org/essays/first-defender.md)
+- [The Universe is Information](https://jedanderson.org/essays/the-universe-is-information.md)
+- [Protecting Its with Bits: The Transformation](https://jedanderson.org/essays/protecting-its-with-bits.md)
+- [The Compression That Sings](https://jedanderson.org/essays/compression-that-sings.md)
+- [Every Question Is a Physical Act](https://jedanderson.org/essays/every-question-is-a-physical-act.md)
+- [The Epistemic Boundary: Observation IS Protection](https://jedanderson.org/essays/observation-is-protection.md)
+- [The Inevitability of Zero-Cost Stewardship](https://jedanderson.org/essays/inevitability-of-zero-cost-stewardship.md)
+- [Nature & Simplicity: How Information Protects Nature](https://jedanderson.org/essays/nature-and-simplicity.md)
+- [Environmental Superintelligence as the Missing Foundation of AI Alignment](https://jedanderson.org/essays/esi-as-missing-foundation-of-ai-alignment.md)
+- [Fighting Entropy in Environmental Information Regulation](https://jedanderson.org/essays/fighting-entropy-environmental-regulation.md)
+- [The Self-Writing Universe](https://jedanderson.org/essays/self-writing-universe.md)
+- [There Is Only One Limit](https://jedanderson.org/essays/there-is-only-one-limit.md)
+- [Environmental Superintelligence: Independent First-Principles Impact Assessment](https://jedanderson.org/essays/environmental-superintelligence-impact-analysis.md)
+- [The Inverted Mountain: Why Every Step Toward Environmental Superintelligence Is Cheaper Than the Last](https://jedanderson.org/essays/inverted-mountain.md)
+- [Rice Presentation on Environmental Superintelligence](https://jedanderson.org/essays/rice-presentation-environmental-superintelligence.md)
+- [The Missing $Quadrillion](https://jedanderson.org/essays/missing-quadrillion.md)
+- [What Is Life… and How to Protect It](https://jedanderson.org/essays/what-is-life-and-how-to-protect-it.md)
+- [The General Theory of Environmental Leverage](https://jedanderson.org/essays/general-theory-of-environmental-leverage.md)
+- [The Physics of Zero-Cost Stewardship](https://jedanderson.org/essays/the-physics-of-zero-cost-stewardship.md)
+- [The Universe Is Learning to Think](https://jedanderson.org/essays/universe-is-learning-to-think.md)
+- [The Negentropic Imperative: Architecting the Universal Biological Interface for Planetary Thriving](https://jedanderson.org/essays/universal-biological-interface.md)
+- [The Environmental Superintelligence Manifesto](https://jedanderson.org/essays/environmental-superintelligence-manifesto.md)
+- [The Thermodynamics of Artificial Intelligence: A First-Principles Analysis of the Maxwellian Demon Hypothesis](https://jedanderson.org/essays/thermodynamics-of-ai-maxwell-demon.md)
+- [Biogeochemical Cycles as Information-Thermodynamic Computational Systems](https://jedanderson.org/essays/biogeochemical-cycles-as-computation.md)
+- [The Thermodynamics of Planetary Stewardship: The Environmental Spatial Intelligence Project at Boca Chica](https://jedanderson.org/essays/boca-chica-environmental-intelligence.md)
+- [The Negentropy Substrate: A First-Principles Validation of Nature's Intelligence as the Training Ground for Physically-Grounded AGI](https://jedanderson.org/essays/negentropy-substrate-agi.md)
+- [The Scaling Imperative: A First-Principles Comparison of Human-Cognitive and Integrated Computational Networks for Planetary-Scale Intelligence](https://jedanderson.org/essays/scaling-imperative-hcn-vs-icn.md)
+- [Protecting Life on Earth: How Many Lives Can We Save?](https://jedanderson.org/essays/protecting-life-on-earth.md)
+- [Compute Together, Stay Together: A First-Principles Analysis of Universal Computation and the Negentropic Imperative for Alignment](https://jedanderson.org/essays/compute-together-stay-together.md)
+- [The Great Externalization: A First-Principles Analysis of the 2025 AI Compute Boom and Its Thermodynamic Consequences for Planetary Stewardship](https://jedanderson.org/essays/great-externalization.md)
+- [The Last Cavalry Charge: Computation's Endgame and Humanity's Non-Computable Edge](https://jedanderson.org/essays/last-cavalry-charge.md)
+- [From Fear to Flourishing: An Architecture for Planetary Thriving in the Information Age](https://jedanderson.org/essays/from-fear-to-flourishing.md)
+- [The Elephant in the Room: AI, the Billable Hour, and the Future of Environmental Consulting & Law](https://jedanderson.org/essays/elephant-in-the-room-billable-hour.md)
+- [The Unthinking Revolution: A Manifesto for the Environmental Profession](https://jedanderson.org/essays/unthinking-revolution-manifesto.md)
+- [The Negentropic Channel: A First-Principles Synthesis of Recent Developments in Direct Neural Communication and Environmental General Intelligence for Universal Communication](https://jedanderson.org/essays/negentropic-channel.md)
+- [Nature's Operating System: A Call to Compute Together](https://jedanderson.org/essays/natures-operating-system.md)
+- [When AI Speaks Nature's Language: Decoding the Planetary Conversation and Encoding Planetary Thriving](https://jedanderson.org/essays/when-ai-speaks-natures-language.md)
+- [Jed's Angel: Maxwell's Demon Reborn, Guarding Nature with Information](https://jedanderson.org/essays/environmental-angel-thermodynamic-cost.md)
+- [Inverting the Stack: A First-Principles Analysis of Computer-Native Environmental Intelligence and the Elevation of Human Cognition](https://jedanderson.org/essays/inverting-the-stack.md)
+- [Law of Unthinking and the Holographic Negentropic Framework: Toward a Paradigm of Proactive Planetary Thriving](https://jedanderson.org/essays/law-of-unthinking-holographic-negentropic-framework.md)
+- [The Law of Unthinking: A Strategic Analysis of the Next Paradigm in Environmental Management](https://jedanderson.org/essays/law-of-unthinking-strategic-analysis.md)
+- [The Unthinking Advance: A Thermodynamic and Computational Analysis of Civilization's Progress](https://jedanderson.org/essays/unthinking-advance.md)
+- [From Protective Walls to Open Gardens: Cultivating Environmental Thriving in the Information Age](https://jedanderson.org/essays/from-protective-walls-to-open-gardens.md)
+- [Quantum AI for Environmental Negentropy: A New Paradigm for Nature Protection](https://jedanderson.org/essays/quantum-ai-environmental-negentropy.md)
+- [The Environmental Angel: Information, Entropy, and the Thermodynamic Limits of Ecological Control](https://jedanderson.org/essays/environmental-angel-maxwells-demon-evolved.md)
+- [The Physics of Environmental Law](https://jedanderson.org/essays/physics-of-environmental-law.md)
+- [Environmental Protection in a Holographic Information Framework](https://jedanderson.org/essays/environmental-protection-holographic-information-framework.md)
+- [Exploratory Jottings: The Spiritual Universe — Human 3.0](https://jedanderson.org/essays/spiritual-universe-human-3-0.md)
+- [Church Presentation on Spirituality and AI](https://jedanderson.org/essays/church-presentation-spirituality-and-ai.md)
+- [The Spiritual AI Future](https://jedanderson.org/essays/spiritual-ai-future.md)
+- [The Human Body, Information, and Spiritual Formation in an Increasingly Technology-Oriented Future](https://jedanderson.org/essays/human-body-information-spiritual-formation.md)
+- [Quantum Physics & Environmental Protection](https://jedanderson.org/essays/quantum-physics-environmental-protection-2019.md)
 
 Full chronological index of every piece: https://jedanderson.org/archive. Full text of every published piece in one file: https://jedanderson.org/llms-full.txt.
