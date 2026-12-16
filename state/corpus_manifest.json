@@ -1,6 +1,6 @@
 {
  "counts": {
-  "pieces": 945,
+  "pieces": 946,
   "quarantined": 0
  },
  "last_run": "2026-12-16",
@@ -549,6 +549,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-12-08",
    "md_sha256": "ecd5241f5b57d9577d08f8435d839fd116cfc22ce15f78f76b11de36dd0ccbef",
+   "source": "site"
+  },
+  "essays/only-ai-can-save-a-river": {
+   "block_hash": "437e36577dd5622dd4d0b5112c484babadf038435762c8dcd842c06af479dcfa",
+   "first_seen": "2026-12-16",
+   "last_changed": "2026-12-16",
+   "md_sha256": "0a75f994ad075f283c1b0a14451e6ebbffe4d5dc772f478b3f6ce1cba407b80c",
    "source": "site"
   },
   "essays/ouch": {
