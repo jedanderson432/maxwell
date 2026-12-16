@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pieces": 944,
+  "pieces": 945,
   "quarantined": 0
  },
- "last_run": "2026-12-15",
+ "last_run": "2026-12-16",
  "pieces": {
   "books/a-victorious-defeat": {
    "block_hash": "79bc1f359aebecdc2ffe6cf6e74110998226c1320d59e454437978ec288eb4be",
@@ -465,6 +465,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-07-26",
    "md_sha256": "dd7f17f8e25d476377e86d9dcb6e54ce15d305b61e229352754249afcd56bc4b",
+   "source": "site"
+  },
+  "essays/math-fell-to-ai-nature-is-next": {
+   "block_hash": "6bda1c48a94b38e8e2eee10a686304fe202f3dde7e37c2371a35374e32db0692",
+   "first_seen": "2026-12-16",
+   "last_changed": "2026-12-16",
+   "md_sha256": "7124181044c5a31841eb9a0cec1f2728ffa5a6f31d73744faf59f8d39305a14b",
    "source": "site"
   },
   "essays/missing-chapter-of-ai-safety": {
