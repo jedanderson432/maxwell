@@ -1,22 +1,22 @@
 {
  "production": {
-  "archive_sha256": "c2996777d1172cbec039da43d7d85e8f19200464ee7f374d1060429bee25b6a7",
+  "archive_sha256": "c0b8d1344a6ded9827fa51bd0e1f081d78dc740fc6a84fb21e6e97554a75553c",
   "concept_doi": "10.5281/zenodo.21609424",
   "concept_recid": "21609424",
-  "doi": "10.5281/zenodo.25304719",
-  "latest_id": 25304719,
-  "latest_recid": 25304719,
+  "doi": "10.5281/zenodo.25390254",
+  "latest_id": 25390254,
+  "latest_recid": 25390254,
   "verified_roundtrip": true,
-  "version": "2026.12.16"
+  "version": "2026.12.18"
  },
  "sandbox": {
-  "archive_sha256": "c2996777d1172cbec039da43d7d85e8f19200464ee7f374d1060429bee25b6a7",
+  "archive_sha256": "c0b8d1344a6ded9827fa51bd0e1f081d78dc740fc6a84fb21e6e97554a75553c",
   "concept_doi": "10.5072/zenodo.573101",
   "concept_recid": "573101",
-  "doi": "10.5072/zenodo.664042",
-  "latest_id": 664042,
-  "latest_recid": 664042,
+  "doi": "10.5072/zenodo.664614",
+  "latest_id": 664614,
+  "latest_recid": 664614,
   "verified_roundtrip": true,
-  "version": "2026.12.16"
+  "version": "2026.12.18"
  }
 }
