@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pieces": 947,
+  "pieces": 948,
   "quarantined": 0
  },
- "last_run": "2026-12-18",
+ "last_run": "2026-12-19",
  "pieces": {
   "books/a-victorious-defeat": {
    "block_hash": "79bc1f359aebecdc2ffe6cf6e74110998226c1320d59e454437978ec288eb4be",
@@ -689,6 +689,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-12-08",
    "md_sha256": "a6eb68d841fa84b15a138437c7e3808fa9cdebae97847328105e3ff132bf34ec",
+   "source": "site"
+  },
+  "essays/second-forest": {
+   "block_hash": "7f9d474e76790eaf6c066d95e1be6a99140272f3d58ea9cd8f8d64fd3a512d51",
+   "first_seen": "2026-12-19",
+   "last_changed": "2026-12-19",
+   "md_sha256": "2b87e2522431eca8bc37d31436494228832ae2331260956586f70d332b8e2c60",
    "source": "site"
   },
   "essays/seeing-the-it-bit": {
