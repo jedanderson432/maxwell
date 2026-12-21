@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pieces": 948,
+  "pieces": 949,
   "quarantined": 0
  },
- "last_run": "2026-12-20",
+ "last_run": "2026-12-21",
  "pieces": {
   "books/a-victorious-defeat": {
    "block_hash": "79bc1f359aebecdc2ffe6cf6e74110998226c1320d59e454437978ec288eb4be",
@@ -136,6 +136,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-12-08",
    "md_sha256": "9b2560a2d2990f4f28fc5c3f72ee77f208d41363eaadc98a1e6f52c8881add20",
+   "source": "site"
+  },
+  "essays/defenders-gardeners-sowers": {
+   "block_hash": "7e47a08b52f23b9cb1817876bd5f58c8e4b8e4b0e621120a1dd746b0100bdcd2",
+   "first_seen": "2026-12-21",
+   "last_changed": "2026-12-21",
+   "md_sha256": "e90e8930c13da534ac3173cdd78f8c168087293667dc2a981e706e4fb501b901",
    "source": "site"
   },
   "essays/elephant-in-the-room-billable-hour": {
