@@ -5,14 +5,14 @@
   "pieces": {}
  },
  "content_held_summary_line": "Action required: none.",
- "distributed_newest_piece": "2026-12-08",
+ "distributed_newest_piece": "2026-12-19",
  "distributed_source": "state/hf.json",
- "last_health_run": "2026-12-15",
- "last_health_run_utc": "2026-12-15T04:00:20Z",
+ "last_health_run": "2026-12-21",
+ "last_health_run_utc": "2026-12-21T17:10:45Z",
  "notes": [
-  "site OK: 944 pieces",
-  "staleness OK: site 2026-12-08 vs distributed 2026-12-08 (0d, limit 7d)",
-  "state OK: 944 rows",
+  "site OK: 949 pieces",
+  "staleness OK: site 2026-12-20 vs distributed 2026-12-19 (1d, limit 7d)",
+  "state OK: 948 rows",
   "CONTENT_HELD 0: nothing withheld",
   "budget OK: $0.00/$30.00",
   "mcp listed: True"
@@ -20,5 +20,5 @@
  "ok": true,
  "pipeline": "green",
  "pipeline_failures": [],
- "site_newest_piece": "2026-12-08"
+ "site_newest_piece": "2026-12-20"
 }
