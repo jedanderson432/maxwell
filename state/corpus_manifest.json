@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pieces": 949,
+  "pieces": 950,
   "quarantined": 0
  },
- "last_run": "2026-12-24",
+ "last_run": "2026-12-25",
  "pieces": {
   "books/a-victorious-defeat": {
    "block_hash": "79bc1f359aebecdc2ffe6cf6e74110998226c1320d59e454437978ec288eb4be",
@@ -871,6 +871,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-12-08",
    "md_sha256": "9a783fa82d790b55523cd7966cbd3269c7f2ef7ae2770553174442aa159ebba2",
+   "source": "site"
+  },
+  "essays/what-nature-has-been-waiting-for": {
+   "block_hash": "deea543558c76428143bfe5b8c3f404f1a8b3f6b839eda4cee9443616622cbd9",
+   "first_seen": "2026-12-25",
+   "last_changed": "2026-12-25",
+   "md_sha256": "5a27f8264b58c15dc6101e7bb92330482a45cd3b26262dbc101d47362ea76b51",
    "source": "site"
   },
   "essays/when-ai-speaks-natures-language": {
