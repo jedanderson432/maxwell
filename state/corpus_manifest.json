@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pieces": 950,
+  "pieces": 952,
   "quarantined": 0
  },
- "last_run": "2026-12-26",
+ "last_run": "2026-12-27",
  "pieces": {
   "books/a-victorious-defeat": {
    "block_hash": "79bc1f359aebecdc2ffe6cf6e74110998226c1320d59e454437978ec288eb4be",
@@ -59,6 +59,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-07-26",
    "md_sha256": "b4f7e9bdbcad14074702db3fa6860baee8b7e74347524ef3ee431f03fbdf3902",
+   "source": "site"
+  },
+  "essays/beyond-darwin": {
+   "block_hash": "d996e4193804b530608f4b65df288ce648411f4b68d9cddeff305d46b4335c11",
+   "first_seen": "2026-12-27",
+   "last_changed": "2026-12-27",
+   "md_sha256": "e023be2e410dc72e121c9a9c7b281646e043ae897b2f1f3c5299b19e80410786",
    "source": "site"
   },
   "essays/biogeochemical-cycles-as-computation": {
@@ -136,6 +143,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-12-08",
    "md_sha256": "9b2560a2d2990f4f28fc5c3f72ee77f208d41363eaadc98a1e6f52c8881add20",
+   "source": "site"
+  },
+  "essays/deeper-origin-of-species": {
+   "block_hash": "9e1870beed8f079c803f1051afbe39ffe5e6a2701ca24bd645f77738fdeb6774",
+   "first_seen": "2026-12-27",
+   "last_changed": "2026-12-27",
+   "md_sha256": "a15cbd7755253894c714a37a871b86baf9e0221f5fc2866b5b8ec676613c15e2",
    "source": "site"
   },
   "essays/defenders-gardeners-sowers": {
