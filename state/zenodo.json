@@ -1,13 +1,13 @@
 {
  "production": {
-  "archive_sha256": "51247be771e767f5408088dbd4efa4a753e4c8c95a82ce36247df7f39d68cabc",
+  "archive_sha256": "e8677f9f6e18a7660622b041486cb6b4584543111e57727171c03dfc8bb86766",
   "concept_doi": "10.5281/zenodo.21609424",
   "concept_recid": "21609424",
-  "doi": "10.5281/zenodo.25635567",
-  "latest_id": 25635567,
-  "latest_recid": 25635567,
+  "doi": "10.5281/zenodo.25728984",
+  "latest_id": 25728984,
+  "latest_recid": 25728984,
   "verified_roundtrip": true,
-  "version": "2026.12.25"
+  "version": "2026.12.28"
  },
  "sandbox": {
   "archive_sha256": "e8677f9f6e18a7660622b041486cb6b4584543111e57727171c03dfc8bb86766",
