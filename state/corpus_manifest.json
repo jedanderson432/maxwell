@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pieces": 952,
+  "pieces": 954,
   "quarantined": 0
  },
- "last_run": "2026-12-28",
+ "last_run": "2026-12-29",
  "pieces": {
   "books/a-victorious-defeat": {
    "block_hash": "79bc1f359aebecdc2ffe6cf6e74110998226c1320d59e454437978ec288eb4be",
@@ -488,6 +488,13 @@
    "md_sha256": "dd7f17f8e25d476377e86d9dcb6e54ce15d305b61e229352754249afcd56bc4b",
    "source": "site"
   },
+  "essays/mass-flourishing": {
+   "block_hash": "f57e34f8041d4d236b72f52850cbb92b4d66714070feb58578f250682b5c4f00",
+   "first_seen": "2026-12-29",
+   "last_changed": "2026-12-29",
+   "md_sha256": "7e1dc4eaac1f17af2a8c94b22b6eb06f80da433bbafb26e896a021a22a234b92",
+   "source": "site"
+  },
   "essays/math-fell-to-ai-nature-is-next": {
    "block_hash": "6bda1c48a94b38e8e2eee10a686304fe202f3dde7e37c2371a35374e32db0692",
    "first_seen": "2026-12-16",
@@ -731,6 +738,13 @@
    "first_seen": "2026-07-26",
    "last_changed": "2026-12-08",
    "md_sha256": "bce6e4ac4b4bc78c50c32cd01889e504f9311eb5e7387c4340b12cfdd87b6cdb",
+   "source": "site"
+  },
+  "essays/sixth-extinction-to-first-mass-flourishing": {
+   "block_hash": "908763cc31a496b80b5a1469b7b927c6be1cde95ee8b347d0488f1e644b46bf9",
+   "first_seen": "2026-12-29",
+   "last_changed": "2026-12-29",
+   "md_sha256": "f95847a6959ef51de71e5d5b34ea7dab1ae092b0b45a101a86132b0dcb6fd146",
    "source": "site"
   },
   "essays/small-and-everywhere": {
